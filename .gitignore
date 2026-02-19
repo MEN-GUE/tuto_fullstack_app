@@ -5,6 +5,8 @@ node_modules
 *.a
 *.so
 
+.log
+
 _obj
 _test
 vendor/
